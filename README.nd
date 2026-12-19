@@ -1,0 +1,30 @@
+# DNA and RNA Sequence Analyzer
+
+## About the Project
+A beginner bioinformatics project built using Python and NumPy to analyze DNA and RNA sequences.
+
+## Features
+- DNA sequence validation
+- RNA sequence validation
+- Nucleotide counting (A, T, G, C and U)
+- Sequence length calculation
+- GC percentage calculation
+- AT percentage calculation for DNA
+- GC content comparison between DNA and RNA
+
+## Technologies Used
+- Python
+- NumPy
+
+## How to Run
+1. Install Python.
+2. Install NumPy:
+   `pip install numpy`
+3. Run the program:
+   `python main.py`
+
+## Learning Goals
+This project demonstrates Python functions, loops, conditional statements, input validation, and NumPy arrays.
+
+## Author
+Aditya Prajapati
